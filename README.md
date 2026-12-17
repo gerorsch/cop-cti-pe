@@ -1,6 +1,6 @@
 # CoP CT&I-PE — Community of Practice in Science, Technology & Innovation (Pernambuco)
 
-**Live site:** https://gerorsch.github.io/site-teste-/
+**Live site:** https://gerorsch.github.io/cop-cti-pe/
 
 Static website for a Community of Practice on Science, Technology & Innovation in Pernambuco, Brazil. It presents dashboards and infographics built from **CAPES** (graduate faculty) and **Scopus** (scientific output) data for faculty at UFRPE, UFPE and UPE.
 
